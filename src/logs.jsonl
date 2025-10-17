@@ -1,0 +1,5 @@
+{"event":"user_registered","email":"alice@example.com","level":"info","timestamp":"2025-01-01T00:00:00Z"}
+{"event":"login_failed","email":"alice@example.com","level":"warn","timestamp":"2025-01-01T00:01:00Z"}
+{"event":"login_failed","email":"bob@example.com","level":"warn","timestamp":"2025-01-01T00:02:00Z"}
+{"event":"login_success","email":"alice@example.com","level":"info","timestamp":"2025-01-01T00:03:00Z"}
+{"event":"login_failed","email":"alice@example.com","level":"warn","timestamp":"2025-01-01T00:04:00Z"}
